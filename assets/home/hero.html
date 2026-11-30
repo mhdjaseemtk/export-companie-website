@@ -1,0 +1,94 @@
+<!-- ==================== CUSTOM HERO (start) ====================
+     Replaces the original Framer hero. Text is plain HTML: edit it here and
+     run `python3 scripts/build-home.py` to inject it into index.html.
+     ============================================================== -->
+<section class="xh" id="xh" aria-label="Introduction">
+  <div class="xh-bg" aria-hidden="true">
+    <img src="assets/home/hero-ship.jpg" srcset="assets/home/hero-ship-1100.jpg 1100w, assets/home/hero-ship.jpg 2000w" sizes="100vw" alt="" fetchpriority="high" decoding="async">
+  </div>
+  <div class="xh-shade" aria-hidden="true"></div>
+  <div class="xh-grain" aria-hidden="true"></div>
+  <p class="xh-word" aria-hidden="true">export</p>
+  <svg class="xh-routeline" viewBox="0 0 1440 200" preserveAspectRatio="none" aria-hidden="true">
+    <path id="xh-path" d="M-20 160 C 260 40, 520 190, 760 110 S 1200 20, 1460 90"/>
+    <circle r="4"><animateMotion dur="14s" repeatCount="indefinite"><mpath href="#xh-path"/></animateMotion></circle>
+  </svg>
+
+  <div class="xh-inner">
+    <div class="xh-copy">
+      <span class="xh-pill xh-rv" style="--d:.15s"><span class="xh-dot"></span>Unmatched worldwide reach</span>
+      <h1 class="xh-title">
+        <span class="xh-line">Global ocean cargo</span>
+        <span class="xh-line">&mdash; <em>efficient</em>, on time</span>
+        <span class="xh-line">and trusted</span>
+      </h1>
+      <p class="xh-sub xh-rv" style="--d:.9s">We move your exports from factory floor to foreign port with full-container and shared-container ocean freight, customs clearance and live tracking, all handled by one team.</p>
+      <div class="xh-ctas xh-rv" style="--d:1.05s">
+        <a class="xh-btn xh-btn--primary" href="contact.html">Get a free quote
+          <span class="xh-ico"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </a>
+        <a class="xh-btn xh-btn--ghost" href="services.html">Our services</a>
+      </div>
+    </div>
+
+    <div class="xh-card xh-rv" id="xh-card" data-tab="schedules" style="--d:.7s">
+      <div class="xh-tabs" role="tablist">
+        <span class="xh-tab-ind" aria-hidden="true"></span>
+        <button class="xh-tab" type="button" role="tab" data-tab="tracking" aria-selected="false">Tracking</button>
+        <button class="xh-tab" type="button" role="tab" data-tab="schedules" aria-selected="true">Schedules</button>
+      </div>
+      <div class="xh-panels">
+        <div class="xh-panel xh-form" role="search" data-panel="tracking" data-kind="track" hidden>
+          <div class="xh-field">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="7" width="18" height="12" rx="1.5"/><path d="M7 7v12M11 7v12M15 7v12M19 7v12M8 7l2-3h4l2 3"/></svg>
+            <label for="xh-track">Container / B/L number</label>
+            <input id="xh-track" type="text" placeholder="e.g. ALTU 482193 6" autocomplete="off">
+          </div>
+          <button class="xh-btn xh-btn--primary xh-submit" type="button" style="width:100%;justify-content:center">Track shipment
+            <span class="xh-spin"></span><span class="xh-ico"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></span>
+          </button>
+          <div class="xh-result" aria-live="polite"><div class="xh-result-inner"></div></div>
+        </div>
+
+        <div class="xh-panel xh-form" role="search" data-panel="schedules" data-kind="schedule">
+          <div class="xh-route">
+            <div class="xh-field">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="3"/><circle cx="12" cy="12" r="8"/></svg>
+              <label for="xh-origin">Origin port</label>
+              <input id="xh-origin" type="text" value="Kochi, India (INCOK)" autocomplete="off">
+            </div>
+            <div class="xh-field">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+              <label for="xh-dest">Destination port</label>
+              <input id="xh-dest" type="text" value="Jebel Ali, UAE (AEJEA)" autocomplete="off">
+            </div>
+            <button class="xh-swap" type="button" aria-label="Swap origin and destination">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4v16M3 8l4-4 4 4M17 20V4M13 16l4 4 4-4"/></svg>
+            </button>
+          </div>
+          <div class="xh-row">
+            <div class="xh-field">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>
+              <label for="xh-date">Departure from</label>
+              <input id="xh-date" type="date">
+            </div>
+            <button class="xh-btn xh-btn--primary xh-submit" type="button">Search
+              <span class="xh-spin"></span><span class="xh-ico"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+            </button>
+          </div>
+          <div class="xh-result" aria-live="polite"><div class="xh-result-inner"></div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="xh-bottom xh-rv" style="--d:1.2s">
+      <div class="xh-stats">
+        <div class="xh-stat"><b data-count="120" data-suffix="+">0</b><span>Countries served</span></div>
+        <div class="xh-stat"><b data-count="18000" data-suffix="+">0</b><span>Containers a year</span></div>
+        <div class="xh-stat"><b data-count="99.2" data-suffix="%">0</b><span>On-time delivery</span></div>
+      </div>
+      <a class="xh-scroll" href="#main"><span class="xh-mouse" aria-hidden="true"></span>Scroll to explore</a>
+    </div>
+  </div>
+</section>
+<!-- ===================== CUSTOM HERO (end) ===================== -->
